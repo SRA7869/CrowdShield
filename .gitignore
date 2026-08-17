@@ -1,0 +1,8 @@
+﻿node_modules/
+.env
+dist/
+build/
+*.log
+crowd_ai_service/yolov8n.pt
+backend/uploads/frames/*
+!backend/uploads/frames/.gitkeep
